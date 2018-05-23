@@ -1,11 +1,11 @@
-本文档由磨链社区-KY翻译，感谢各位。
+本文档由 **磨链社区-KY** 翻译，感谢各位。
 
 欢迎来到 EOSIO wiki。本文档主要是给希望了解 EOSIO 软件的开发者作为入门指引的。希望更深入了解 EOSIO 软件的话, 请前往 [官方仓库](https://github.com/EOSIO/eos)，或者 [官方文档](https://github.com/EOSIO/Documentation)。欢迎大家提出意见和建议。
 
 ---
 **Wiki 导航**
 
-- [词汇表](Glossary)
+- [词汇表](词汇表)
 - [设置本地环境]
   * [获取源码]
   * [构建 EOSIO]
@@ -18,7 +18,7 @@
   * [keosd]
   * [launcher]
   * [eosiocpp]
-- [公共测试网络](用
+- [公共测试网络]()  :no_entry_sign: 当前不可用
 - [账户和权限]
   * [钱包]
   * [账户]
