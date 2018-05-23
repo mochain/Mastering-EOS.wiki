@@ -12,12 +12,12 @@
   * [创建和启动单节点测试网络]
   * [Docker]
   * [故障处理指南]
-- [程序和工具]
-  * [nodeos]
-  * [cleos]
-  * [keosd]
-  * [launcher]
-  * [eosiocpp]
+- [程序和工具](程序和工具)
+  * [nodeos](程序和工具#nodeos)
+  * [cleos](程序和工具#cleos)
+  * [keosd](程序和工具#keosd)
+  * [launcher](程序和工具#launcher)
+  * [eosiocpp](程序和工具#eosiocpp)
 - [公共测试网络]()  :no_entry_sign: 当前不可用
 - [账户和权限]
   * [钱包]
