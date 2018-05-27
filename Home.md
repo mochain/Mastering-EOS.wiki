@@ -27,7 +27,7 @@
 - [命令行界面钱包]
   * [概述]
   * [如何运行keosd]
-- [Cleos 命令行参考]
+- [Cleos 命令参考](命令参考)
 - [持久化 API]
   * [概述]
   * [The EOSIO Multi-Index API]
